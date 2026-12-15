@@ -55,6 +55,25 @@ JS 在 data 中维护页面状态，onLoad 拉数据、onPullDownRefresh 下拉�
 
 本系统前端为静态页面，未使用前端框架，页面之间通过超链接跳转，数据由后端模板或接口直接渲染。
 
+## 界面截图
+
+[![二手交易首页](https://raw.githubusercontent.com/shiyecoder/project-showcase/ed694508865b838bfac25f6ee1eaf2b9c4e8847f/assets/project-details/a-254/01.jpg)](https://raw.githubusercontent.com/shiyecoder/project-showcase/ed694508865b838bfac25f6ee1eaf2b9c4e8847f/assets/project-details/a-254/01.jpg)
+[![商品分类](https://raw.githubusercontent.com/shiyecoder/project-showcase/ed694508865b838bfac25f6ee1eaf2b9c4e8847f/assets/project-details/a-254/02.jpg)](https://raw.githubusercontent.com/shiyecoder/project-showcase/ed694508865b838bfac25f6ee1eaf2b9c4e8847f/assets/project-details/a-254/02.jpg)
+
+[![商品详情](https://raw.githubusercontent.com/shiyecoder/project-showcase/ed694508865b838bfac25f6ee1eaf2b9c4e8847f/assets/project-details/a-254/03.jpg)](https://raw.githubusercontent.com/shiyecoder/project-showcase/ed694508865b838bfac25f6ee1eaf2b9c4e8847f/assets/project-details/a-254/03.jpg)
+[![发布闲置物品](https://raw.githubusercontent.com/shiyecoder/project-showcase/ed694508865b838bfac25f6ee1eaf2b9c4e8847f/assets/project-details/a-254/04.jpg)](https://raw.githubusercontent.com/shiyecoder/project-showcase/ed694508865b838bfac25f6ee1eaf2b9c4e8847f/assets/project-details/a-254/04.jpg)
+
+[![个人中心](https://raw.githubusercontent.com/shiyecoder/project-showcase/ed694508865b838bfac25f6ee1eaf2b9c4e8847f/assets/project-details/a-254/05.jpg)](https://raw.githubusercontent.com/shiyecoder/project-showcase/ed694508865b838bfac25f6ee1eaf2b9c4e8847f/assets/project-details/a-254/05.jpg)
+[![订单管理](https://raw.githubusercontent.com/shiyecoder/project-showcase/ed694508865b838bfac25f6ee1eaf2b9c4e8847f/assets/project-details/a-254/06.jpg)](https://raw.githubusercontent.com/shiyecoder/project-showcase/ed694508865b838bfac25f6ee1eaf2b9c4e8847f/assets/project-details/a-254/06.jpg)
+
+[![我的商品](https://raw.githubusercontent.com/shiyecoder/project-showcase/ed694508865b838bfac25f6ee1eaf2b9c4e8847f/assets/project-details/a-254/07.jpg)](https://raw.githubusercontent.com/shiyecoder/project-showcase/ed694508865b838bfac25f6ee1eaf2b9c4e8847f/assets/project-details/a-254/07.jpg)
+[![收藏清单](https://raw.githubusercontent.com/shiyecoder/project-showcase/ed694508865b838bfac25f6ee1eaf2b9c4e8847f/assets/project-details/a-254/08.jpg)](https://raw.githubusercontent.com/shiyecoder/project-showcase/ed694508865b838bfac25f6ee1eaf2b9c4e8847f/assets/project-details/a-254/08.jpg)
+
+[![校园用户](https://raw.githubusercontent.com/shiyecoder/project-showcase/ed694508865b838bfac25f6ee1eaf2b9c4e8847f/assets/project-details/a-254/09.jpg)](https://raw.githubusercontent.com/shiyecoder/project-showcase/ed694508865b838bfac25f6ee1eaf2b9c4e8847f/assets/project-details/a-254/09.jpg)
+[![实名认证表单](https://raw.githubusercontent.com/shiyecoder/project-showcase/ed694508865b838bfac25f6ee1eaf2b9c4e8847f/assets/project-details/a-254/10.jpg)](https://raw.githubusercontent.com/shiyecoder/project-showcase/ed694508865b838bfac25f6ee1eaf2b9c4e8847f/assets/project-details/a-254/10.jpg)
+
+图片来自本地运行截图（演示数据，浏览器兼容环境）。
+
 ### 功能要点
 
 - 首页物品推荐、分类浏览、商品详情、图片上传发布、收藏与取消、我的发布管理
